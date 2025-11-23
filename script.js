@@ -48,6 +48,9 @@ function searchImages() {
   });
   val.addEventListener("blur", () => {
     document.querySelector('.overlay').style.display = "none";
+    document.querySelector('.overlay').style.display = "none";
+    document.querySelector(".searchdata").style.display="none";
+    
   })
   val.addEventListener("input", () => {
     const filterArray = data.filter(obj => obj.name.toLocaleLowerCase().startsWith(val.value));
